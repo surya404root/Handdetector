@@ -1,7 +1,6 @@
-# Handdetector
+# ✋🏻 Handdetector
 <div align="center">
 
-# ✋ HandDetector  
 ### Real-Time Hand Detection & Gesture Recognition using Computer Vision
 
 A lightweight and beginner-friendly project that detects human hands in real time using a camera feed and interprets hand gestures using computer vision techniques.
@@ -43,7 +42,6 @@ This project focuses on:
 🌐 Live Demo (if hosted):  
 👉 https://surya404root.github.io/Handdetector/
 
-> Tip: Add a GIF or screenshot here to dramatically increase repo attractiveness.
 
 ---
 
@@ -51,9 +49,62 @@ This project focuses on:
 
 - **Python**
 - **OpenCV**
-- **MediaPipe** (if used)
 - **HTML/CSS** (for demo or UI, if applicable)
 
 ---
 
-## 📂 Project Structure
+## 🛠 Installation
+
+### 1️⃣ Clone the Repository
+
+```
+git clone https://github.com/surya404root/Handdetector.git
+cd Handdetector
+```
+
+### 2️⃣ Install Dependencies
+```
+pip install opencv-python mediapipe
+```
+
+## ▶️ Usage
+```
+python run.py
+```
+📸 Your camera will open, and the system will start detecting hands in real time.
+Try different hand gestures and observe how landmarks are tracked.
+
+---
+## 🚀 Use Cases
+• 🤖 Gesture-based control systems
+
+• 🎮 Game input using hand gestures
+
+• 🧠 Learning computer vision fundamentals
+
+• 🖥 Touch-free user interfaces
+
+• 🔐 Security & surveillance research
+
+## 🤝 Contributing
+Contributions are welcome and appreciated!
+
+1. Fork the repository
+2. Create a feature branch
+```
+git checkout -b feature-name
+```
+3. Commit your changes
+4. Push to your fork
+5. Open a Pull Request
+
+---
+## 👤 Author
+**Surya (surya404root)**
+🔐 Security Enthusiast | 💻 Developer | 🤖 Computer Vision Learner
+
+📌 GitHub: https://github.com/surya404root
+
+---
+
+⭐ If you like this project, don’t forget to star the repo! ⭐
